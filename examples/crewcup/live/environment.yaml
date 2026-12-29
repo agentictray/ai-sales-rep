@@ -1,0 +1,3 @@
+# No tools, so it needs no network. Add hosts only when you give it a tool that calls one.
+name: crewcup-sales-env
+config: {type: cloud, networking: {type: limited}}

@@ -1,0 +1,5 @@
+FROM jonas@brotzeit.example, 27 Dec 2026, 18:12
+We're also looking at ShiftPal. They connect to our till. Do you? And who sees the wages in the payroll file?
+
+FROM ana@littlefern.example, 26 Dec 2026, 09:40
+On which day do you charge me the first time? My trial ends on 4 January.

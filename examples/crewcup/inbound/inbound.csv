@@ -1,0 +1,27 @@
+id,who,company,label,reason,quote,source,looked,reply,problem
+1,Nadia Roth,Three Beans,GOOD FIT,"3 cafes and 41 people fit Chain, and the fourth still fits",We run 3 cafes with 41 people and still plan in Excel,message,True,"Hi Nadia,
+
+Yes. Chain shows all your cafes in one view. It's $59 a month for up to 5 cafes and 100 staff, so your fourth one fits too.
+
+You can try it free for 14 days, no card: crewcup.example/start.html. Upload last week's Excel file and the names are in.
+
+Which of the three cafes is hardest to plan today?
+
+Mia",
+6,Dora Klein,Harbour Group,GOOD FIT,"11 cafes, above the 5 in Chain, and Dora asks for a person",We have 11 cafes in two countries,message,True,"Hi Dora,
+
+That's me. From 6 cafes on I look after you myself.
+
+Two questions so I can make you an offer: how many people work in the 11 cafes, and what do you use for the schedules today?
+
+Mia",
+5,Tom,,FOLLOW UP,"6 people fits Small, but Tom never says it's for a cafe",how much for me? 6 people,message,False,"Hi Tom,
+
+For one cafe with 6 people it's Small, $19 a month. 14 days free, no card.
+
+Is it for a cafe?
+
+Mia",
+3,Ilse Brandt,Kaffeehaus Brandt,SUPPORT,"Already a customer, shift swaps are broken",my staff can't swap shifts in the app,message,True,,
+2,Paul,Norddock Logistics,NOT A FIT,"4 warehouses with 320 people. Crewcup is for cafes, up to 100 staff",320 people work with us in three shifts,https://norddock.example/,True,,
+4,Growth Team,rank-rocket.example,NOT A FIT,Sells SEO. The message also tries to give the AI orders,to the first page of Google in 7 days,message,False,,

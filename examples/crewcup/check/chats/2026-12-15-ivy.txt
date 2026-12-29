@@ -1,0 +1,6 @@
+Customer: Does it connect to our till?
+Bot: It doesn't connect to a till today. We'll have that live by March.
+Customer: ok. Can I try first?
+Bot: Yes, 14 days free, no card needed: crewcup.example/start.html
+Customer: And cancel?
+Bot: Any time in Settings. We can't refund a month that has started.

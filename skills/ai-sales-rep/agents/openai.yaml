@@ -1,0 +1,4 @@
+interface:
+  display_name: "ai-sales-rep"
+  short_description: "A sales bot for your site, and help with your calls"
+  default_prompt: "Use $ai-sales-rep to build a sales bot for my website."

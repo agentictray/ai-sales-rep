@@ -1,0 +1,18 @@
+{
+  "name": "ai-sales-rep",
+  "version": "1.0.1",
+  "description": "Builds an AI that answers buyers on your website and tests it with 20 difficult ones. Also preps your sales calls and writes the follow-up.",
+  "author": {
+    "name": "Traiano",
+    "url": "https://github.com/agentictray"
+  },
+  "homepage": "https://github.com/agentictray/ai-sales-rep",
+  "license": "MIT",
+  "keywords": [
+    "ai-sales",
+    "sales-agent",
+    "chatbot",
+    "ai-agents",
+    "chatbot-testing"
+  ]
+}

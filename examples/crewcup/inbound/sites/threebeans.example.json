@@ -1,0 +1,14 @@
+{
+  "site": "threebeans.example",
+  "date": "2026-12-28",
+  "pages": [
+    {
+      "url": "https://threebeans.example/",
+      "title": "Three Beans",
+      "text": "Three Beans. Coffee and cake in Leipzig since 2017. Our cafes: Südplatz, Plagwitz, Hauptbahnhof. We are hiring baristas, shifts from 6 in the morning.",
+      "links": {}
+    }
+  ],
+  "failed": [],
+  "not_read": []
+}

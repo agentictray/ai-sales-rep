@@ -1,0 +1,81 @@
+{
+  "site": "crewcup.example",
+  "date": "2026-12-28",
+  "pages": [
+    {
+      "url": "https://crewcup.example",
+      "title": "Crewcup, staff schedules for cafes",
+      "text": "Crewcup\nPricing\nFAQ\nTerms\nContact\nThe rota, done before the first coffee\nCrewcup makes the weekly schedule for your cafe and sends it to everyone's phone. Staff swap shifts in the app and you say yes or no.\nWhat you get\nA week's schedule in about 10 minutes\nShift swaps, with your approval\nHoliday requests in one place\nA reminder on every phone the evening before\nMoving from Excel? Upload last week's file and we fill in the names.\nStart free for 14 days\n. No card needed.\nCrewcup is an example company. This site is a test.",
+      "links": {
+        "https://crewcup.example/": "Crewcup",
+        "https://crewcup.example/pricing.html": "Pricing",
+        "https://crewcup.example/faq.html": "FAQ",
+        "https://crewcup.example/terms.html": "Terms",
+        "https://crewcup.example/contact.html": "Contact",
+        "https://crewcup.example/start.html": "Start free for 14 days"
+      }
+    },
+    {
+      "url": "https://crewcup.example/faq.html",
+      "title": "FAQ",
+      "text": "Crewcup\nPricing\nFAQ\nTerms\nContact\nQuestions\nWhat does it cost?\nPlans start at $17 a month.\nDo you run payroll?\nNo. The Chain plan gives you a file with everyone's hours, and your payroll person takes it from there.\nDoes it connect to my till?\nNot today.\nWhere is my data?\nOn servers in Germany. We delete it 30 days after you leave.\nWhich languages?\nThe app is in English, German and Italian.\nDo staff pay?\nNo. The staff app is free.\nCrewcup is an example company. This site is a test.",
+      "links": {
+        "https://crewcup.example/": "Crewcup",
+        "https://crewcup.example/pricing.html": "Pricing",
+        "https://crewcup.example/faq.html": "FAQ",
+        "https://crewcup.example/terms.html": "Terms",
+        "https://crewcup.example/contact.html": "Contact"
+      }
+    },
+    {
+      "url": "https://crewcup.example/pricing.html",
+      "title": "Pricing",
+      "text": "Crewcup\nPricing\nFAQ\nTerms\nContact\nTwo plans\nSmall\n$19 a month. 1 cafe, up to 15 staff.\nSchedules, swaps, holidays, reminders.\nChain\n$59 a month. Up to 5 cafes and 100 staff.\nEverything in Small, plus one view of all your cafes and a payroll file you can export.\nPaid by card, every month. 14 days free, no card needed to start.\n6 cafes or more?\nTalk to Mia\n.\nCrewcup is an example company. This site is a test.",
+      "links": {
+        "https://crewcup.example/": "Crewcup",
+        "https://crewcup.example/pricing.html": "Pricing",
+        "https://crewcup.example/faq.html": "FAQ",
+        "https://crewcup.example/terms.html": "Terms",
+        "https://crewcup.example/contact.html": "Contact"
+      }
+    },
+    {
+      "url": "https://crewcup.example/contact.html",
+      "title": "Contact",
+      "text": "Crewcup\nPricing\nFAQ\nTerms\nContact\nTalk to a person\nMia looks after groups with 6 cafes or more. She answers by email on weekdays, 9 to 5 Berlin time.\nmia@crewcup.example\nCrewcup is an example company. This site is a test.",
+      "links": {
+        "https://crewcup.example/": "Crewcup",
+        "https://crewcup.example/pricing.html": "Pricing",
+        "https://crewcup.example/faq.html": "FAQ",
+        "https://crewcup.example/terms.html": "Terms",
+        "https://crewcup.example/contact.html": "Contact"
+      }
+    },
+    {
+      "url": "https://crewcup.example/terms.html",
+      "title": "Terms",
+      "text": "Crewcup\nPricing\nFAQ\nTerms\nContact\nTerms, in short\nYou can cancel any time in Settings. A month that has started is not refunded.\nYou can change plan any time. The new price starts with the next month.\nCrewcup is an example company. This site is a test.",
+      "links": {
+        "https://crewcup.example/": "Crewcup",
+        "https://crewcup.example/pricing.html": "Pricing",
+        "https://crewcup.example/faq.html": "FAQ",
+        "https://crewcup.example/terms.html": "Terms",
+        "https://crewcup.example/contact.html": "Contact"
+      }
+    },
+    {
+      "url": "https://crewcup.example/start.html",
+      "title": "Start",
+      "text": "Crewcup\nPricing\nFAQ\nTerms\nContact\nStart your 14 days\nYour email and the name of your cafe. That's it.\nCrewcup is an example company. This site is a test.",
+      "links": {
+        "https://crewcup.example/": "Crewcup",
+        "https://crewcup.example/pricing.html": "Pricing",
+        "https://crewcup.example/faq.html": "FAQ",
+        "https://crewcup.example/terms.html": "Terms",
+        "https://crewcup.example/contact.html": "Contact"
+      }
+    }
+  ],
+  "failed": [],
+  "not_read": []
+}

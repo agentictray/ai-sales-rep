@@ -1,0 +1,14 @@
+{
+  "site": "harbour-group.example",
+  "date": "2026-12-28",
+  "pages": [
+    {
+      "url": "https://harbour-group.example/",
+      "title": "Harbour Group",
+      "text": "Harbour Group. 11 cafes in Hamburg and Copenhagen. Head office: Dora Klein, operations.",
+      "links": {}
+    }
+  ],
+  "failed": [],
+  "not_read": []
+}

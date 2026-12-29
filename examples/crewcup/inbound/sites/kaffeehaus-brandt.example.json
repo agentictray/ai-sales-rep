@@ -1,0 +1,14 @@
+{
+  "site": "kaffeehaus-brandt.example",
+  "date": "2026-12-28",
+  "pages": [
+    {
+      "url": "https://kaffeehaus-brandt.example/",
+      "title": "Kaffeehaus Brandt",
+      "text": "Kaffeehaus Brandt in Bremen. Open every day from 8 to 18.",
+      "links": {}
+    }
+  ],
+  "failed": [],
+  "not_read": []
+}

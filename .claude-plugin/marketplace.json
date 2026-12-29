@@ -1,0 +1,14 @@
+{
+  "name": "ai-sales-rep",
+  "owner": {
+    "name": "Traiano",
+    "url": "https://github.com/agentictray"
+  },
+  "plugins": [
+    {
+      "name": "ai-sales-rep",
+      "source": "./",
+      "description": "Builds an AI that answers buyers on your website, and gets you ready for your own sales calls."
+    }
+  ]
+}

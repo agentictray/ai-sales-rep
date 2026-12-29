@@ -1,0 +1,39 @@
+{
+  "products": [
+    {
+      "name": "Small",
+      "who": "One cafe with up to 15 staff.",
+      "pain": "The owner makes the week in Excel and gets swap requests on the phone.",
+      "ask": "Who changes the plan today when someone calls in sick?",
+      "pushback": [
+        {
+          "they": "Excel is free",
+          "say": "True. Keep it if swaps don't cost you time. If they do, try 14 days free with last week's file."
+        },
+        {
+          "they": "I want to stop whenever I like",
+          "say": "You can, in Settings. A month that has started isn't refunded."
+        }
+      ]
+    },
+    {
+      "name": "Chain",
+      "who": "More than one cafe, up to 5, with up to 100 staff.",
+      "pain": "Every cafe has its own file, and nobody sees all of them.",
+      "ask": "How do you find out today that one cafe is short of people?",
+      "pushback": [
+        {
+          "they": "Does it do payroll?",
+          "say": "No. It exports a file with everyone's hours for the payroll you have."
+        },
+        {
+          "they": "Does it connect to our till?",
+          "say": "Not today."
+        }
+      ],
+      "not_yet": [
+        "When it connects to a till. There's no date."
+      ]
+    }
+  ]
+}

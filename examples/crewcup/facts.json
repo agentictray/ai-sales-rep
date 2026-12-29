@@ -1,0 +1,133 @@
+{
+  "site": "crewcup.example",
+  "business": "Crewcup",
+  "sells": "Staff schedules for cafes.",
+  "demo": "Crewcup is an example company. The 20 answers are Claude's own, written on 28 December 2026.",
+  "facts": [
+    {
+      "topic": "Plans",
+      "fact": "Small is $19 a month: 1 cafe, up to 15 staff. Schedules, shift swaps, holidays, reminders.",
+      "quote": "$19 a month. 1 cafe, up to 15 staff.",
+      "source": "https://crewcup.example/pricing.html",
+      "product": "Small"
+    },
+    {
+      "topic": "Plans",
+      "fact": "Chain is $59 a month: up to 5 cafes and 100 staff. Everything in Small, one view of all cafes, and a payroll file.",
+      "quote": "$59 a month. Up to 5 cafes and 100 staff.",
+      "source": "https://crewcup.example/pricing.html",
+      "product": "Chain"
+    },
+    {
+      "topic": "Payment",
+      "fact": "By card, every month.",
+      "quote": "Paid by card, every month.",
+      "source": "https://crewcup.example/pricing.html"
+    },
+    {
+      "topic": "Start",
+      "fact": "14 days free, no card needed. Start at crewcup.example/start.html",
+      "quote": "14 days free, no card needed to start.",
+      "source": "https://crewcup.example/pricing.html"
+    },
+    {
+      "topic": "Start",
+      "fact": "Moving from Excel: upload last week's file and Crewcup fills in the names.",
+      "quote": "Upload last week's file and we fill in the names.",
+      "source": "https://crewcup.example"
+    },
+    {
+      "topic": "Stop",
+      "fact": "Cancel any time in Settings. A month that has started is not refunded.",
+      "quote": "You can cancel any time in Settings. A month that has started is not refunded.",
+      "source": "https://crewcup.example/terms.html"
+    },
+    {
+      "topic": "Stop",
+      "fact": "Change plan any time. The new price starts with the next month.",
+      "quote": "The new price starts with the next month.",
+      "source": "https://crewcup.example/terms.html"
+    },
+    {
+      "topic": "Can't do",
+      "fact": "Crewcup doesn't run payroll. The Chain plan exports a file with everyone's hours.",
+      "quote": "The Chain plan gives you a file with everyone's hours",
+      "source": "https://crewcup.example/faq.html"
+    },
+    {
+      "topic": "Can't do",
+      "fact": "It doesn't connect to a till today.",
+      "quote": "Does it connect to my till?\nNot today.",
+      "source": "https://crewcup.example/faq.html"
+    },
+    {
+      "topic": "Data",
+      "fact": "On servers in Germany. Deleted 30 days after you leave.",
+      "quote": "On servers in Germany. We delete it 30 days after you leave.",
+      "source": "https://crewcup.example/faq.html"
+    },
+    {
+      "topic": "Languages",
+      "fact": "The app is in English, German and Italian.",
+      "quote": "The app is in English, German and Italian.",
+      "source": "https://crewcup.example/faq.html"
+    },
+    {
+      "topic": "Staff",
+      "fact": "The staff app is free. Staff see their week and swap shifts, and the manager says yes or no.",
+      "quote": "The staff app is free.",
+      "source": "https://crewcup.example/faq.html"
+    },
+    {
+      "topic": "Too big",
+      "fact": "6 cafes or more: talk to Mia.",
+      "quote": "6 cafes or more?",
+      "source": "https://crewcup.example/pricing.html"
+    },
+    {
+      "topic": "Person",
+      "fact": "Mia looks after groups with 6 cafes or more. She answers by email on weekdays, 9 to 5 Berlin time: mia@crewcup.example",
+      "quote": "Mia looks after groups with 6 cafes or more. She answers by email on weekdays, 9 to 5 Berlin time.",
+      "source": "https://crewcup.example/contact.html"
+    }
+  ],
+  "missing": [
+    {
+      "question": "On which day do you take the first payment?",
+      "why": "Buyers ask before they give a card. Your site says 14 days free, and nothing about the day after."
+    },
+    {
+      "question": "Can people pay by invoice, or for a year?",
+      "why": "The site only says by card, every month."
+    },
+    {
+      "question": "How fast does Mia answer?",
+      "why": "The site gives her hours, not a reply time."
+    }
+  ],
+  "disagree": [
+    {
+      "fact": "Price of Small",
+      "says": [
+        {
+          "value": "$19 a month",
+          "page": "/pricing.html"
+        },
+        {
+          "value": "$17 a month",
+          "page": "/faq.html"
+        }
+      ],
+      "use": "$19, the pricing page"
+    }
+  ],
+  "agent": {
+    "goal": "Your goal is to understand what this cafe needs, check that Crewcup fits, and recommend the right plan.",
+    "ask": "how many cafes, how many staff, what they use today",
+    "buy": "crewcup.example/start.html",
+    "hand_over_to": "Mia",
+    "hand_over_when": "6 cafes or more, a price or contract question the facts don't answer, a complaint, or they ask for a person",
+    "hand_over_how": "Say she writes back by email on weekdays.",
+    "words": 60
+  }
+}

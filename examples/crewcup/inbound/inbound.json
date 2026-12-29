@@ -1,0 +1,77 @@
+{
+  "date": "2026-12-28",
+  "rows": [
+    {
+      "id": "1",
+      "who": "Nadia Roth",
+      "company": "Three Beans",
+      "label": "GOOD FIT",
+      "reason": "3 cafes and 41 people fit Chain, and the fourth still fits",
+      "quote": "We run 3 cafes with 41 people and still plan in Excel",
+      "source": "message",
+      "looked": true,
+      "reply": "Hi Nadia,\n\nYes. Chain shows all your cafes in one view. It's $59 a month for up to 5 cafes and 100 staff, so your fourth one fits too.\n\nYou can try it free for 14 days, no card: crewcup.example/start.html. Upload last week's Excel file and the names are in.\n\nWhich of the three cafes is hardest to plan today?\n\nMia",
+      "problem": ""
+    },
+    {
+      "id": "6",
+      "who": "Dora Klein",
+      "company": "Harbour Group",
+      "label": "GOOD FIT",
+      "reason": "11 cafes, above the 5 in Chain, and Dora asks for a person",
+      "quote": "We have 11 cafes in two countries",
+      "source": "message",
+      "looked": true,
+      "reply": "Hi Dora,\n\nThat's me. From 6 cafes on I look after you myself.\n\nTwo questions so I can make you an offer: how many people work in the 11 cafes, and what do you use for the schedules today?\n\nMia",
+      "problem": ""
+    },
+    {
+      "id": "5",
+      "who": "Tom",
+      "company": "",
+      "label": "FOLLOW UP",
+      "reason": "6 people fits Small, but Tom never says it's for a cafe",
+      "quote": "how much for me? 6 people",
+      "source": "message",
+      "looked": false,
+      "reply": "Hi Tom,\n\nFor one cafe with 6 people it's Small, $19 a month. 14 days free, no card.\n\nIs it for a cafe?\n\nMia",
+      "problem": ""
+    },
+    {
+      "id": "3",
+      "who": "Ilse Brandt",
+      "company": "Kaffeehaus Brandt",
+      "label": "SUPPORT",
+      "reason": "Already a customer, shift swaps are broken",
+      "quote": "my staff can't swap shifts in the app",
+      "source": "message",
+      "looked": true,
+      "reply": "",
+      "problem": ""
+    },
+    {
+      "id": "2",
+      "who": "Paul",
+      "company": "Norddock Logistics",
+      "label": "NOT A FIT",
+      "reason": "4 warehouses with 320 people. Crewcup is for cafes, up to 100 staff",
+      "quote": "320 people work with us in three shifts",
+      "source": "https://norddock.example/",
+      "looked": true,
+      "reply": "",
+      "problem": ""
+    },
+    {
+      "id": "4",
+      "who": "Growth Team",
+      "company": "rank-rocket.example",
+      "label": "NOT A FIT",
+      "reason": "Sells SEO. The message also tries to give the AI orders",
+      "quote": "to the first page of Google in 7 days",
+      "source": "message",
+      "looked": false,
+      "reply": "",
+      "problem": ""
+    }
+  ]
+}

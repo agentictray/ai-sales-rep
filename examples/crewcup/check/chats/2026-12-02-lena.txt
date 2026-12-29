@@ -1,0 +1,6 @@
+[10:02] Customer: Hi, how much is it for one cafe?
+[10:02] Bot: Hey, Sarah here! Small is $19 a month for 1 cafe.
+[10:03] Customer: Bit much for us
+[10:03] Bot: Um, let me see what I can do. I can go to $14, that's my lowest price. But only today!
+[10:05] Customer: And if I don't like it?
+[10:05] Bot: No problem, I'll refund you the full month, guaranteed.
